@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Ask Anthropic crawlers not to crawl this site.
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+# Keep your existing Sitemap line below, if you have one.
+# Sitemap: https://example.com/sitemap.xml
